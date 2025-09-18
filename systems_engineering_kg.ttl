@@ -1,0 +1,37 @@
+@prefix se: <http://example.org/systems_engineering#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+se:component_380677b9-1606-43fb-bde0-e7947638bfea a se:Component ;
+    se:hasDescription "Service handling user authentication" ;
+    se:hasIdentifier "380677b9-1606-43fb-bde0-e7947638bfea" ;
+    se:implements se:requirement_cac54294-5266-4816-b41f-6b383ee7f72b .
+
+se:component_fb59471e-ac4c-4efd-8e2d-d90c340e6636 a se:Component ;
+    se:hasDescription "Database access and management component" ;
+    se:hasIdentifier "fb59471e-ac4c-4efd-8e2d-d90c340e6636" ;
+    se:implements se:requirement_e5cdd7a9-e55f-43a9-8397-7df00b4cd315 .
+
+se:test_f3f24dc3-ee94-4ee9-a8d3-620f0a65d31f a se:TestCase ;
+    se:hasDescription "Comprehensive authentication testing" ;
+    se:hasIdentifier "f3f24dc3-ee94-4ee9-a8d3-620f0a65d31f" ;
+    se:verifies se:requirement_496361aa-c99f-4d42-a33d-e90805e58440,
+        se:requirement_cac54294-5266-4816-b41f-6b383ee7f72b .
+
+se:requirement_496361aa-c99f-4d42-a33d-e90805e58440 a se:NonFunctionalRequirement ;
+    se:hasDescription "System response time shall not exceed 2 seconds" ;
+    se:hasIdentifier "496361aa-c99f-4d42-a33d-e90805e58440" ;
+    se:hasPriority 2 ;
+    se:hasStatus "draft" .
+
+se:requirement_e5cdd7a9-e55f-43a9-8397-7df00b4cd315 a se:FunctionalRequirement ;
+    se:hasDescription "All data shall be encrypted at rest and in transit" ;
+    se:hasIdentifier "e5cdd7a9-e55f-43a9-8397-7df00b4cd315" ;
+    se:hasPriority 1 ;
+    se:hasStatus "draft" .
+
+se:requirement_cac54294-5266-4816-b41f-6b383ee7f72b a se:FunctionalRequirement ;
+    se:hasDescription "System shall authenticate users using multi-factor authentication" ;
+    se:hasIdentifier "cac54294-5266-4816-b41f-6b383ee7f72b" ;
+    se:hasPriority 1 ;
+    se:hasStatus "draft" .
+

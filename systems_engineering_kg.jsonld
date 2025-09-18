@@ -1,0 +1,149 @@
+[
+  {
+    "@id": "http://example.org/systems_engineering#requirement_cac54294-5266-4816-b41f-6b383ee7f72b",
+    "@type": [
+      "http://example.org/systems_engineering#FunctionalRequirement"
+    ],
+    "http://example.org/systems_engineering#hasDescription": [
+      {
+        "@value": "System shall authenticate users using multi-factor authentication"
+      }
+    ],
+    "http://example.org/systems_engineering#hasIdentifier": [
+      {
+        "@value": "cac54294-5266-4816-b41f-6b383ee7f72b"
+      }
+    ],
+    "http://example.org/systems_engineering#hasPriority": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://example.org/systems_engineering#hasStatus": [
+      {
+        "@value": "draft"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/systems_engineering#requirement_e5cdd7a9-e55f-43a9-8397-7df00b4cd315",
+    "@type": [
+      "http://example.org/systems_engineering#FunctionalRequirement"
+    ],
+    "http://example.org/systems_engineering#hasDescription": [
+      {
+        "@value": "All data shall be encrypted at rest and in transit"
+      }
+    ],
+    "http://example.org/systems_engineering#hasIdentifier": [
+      {
+        "@value": "e5cdd7a9-e55f-43a9-8397-7df00b4cd315"
+      }
+    ],
+    "http://example.org/systems_engineering#hasPriority": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1
+      }
+    ],
+    "http://example.org/systems_engineering#hasStatus": [
+      {
+        "@value": "draft"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/systems_engineering#test_f3f24dc3-ee94-4ee9-a8d3-620f0a65d31f",
+    "@type": [
+      "http://example.org/systems_engineering#TestCase"
+    ],
+    "http://example.org/systems_engineering#hasDescription": [
+      {
+        "@value": "Comprehensive authentication testing"
+      }
+    ],
+    "http://example.org/systems_engineering#hasIdentifier": [
+      {
+        "@value": "f3f24dc3-ee94-4ee9-a8d3-620f0a65d31f"
+      }
+    ],
+    "http://example.org/systems_engineering#verifies": [
+      {
+        "@id": "http://example.org/systems_engineering#requirement_cac54294-5266-4816-b41f-6b383ee7f72b"
+      },
+      {
+        "@id": "http://example.org/systems_engineering#requirement_496361aa-c99f-4d42-a33d-e90805e58440"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/systems_engineering#requirement_496361aa-c99f-4d42-a33d-e90805e58440",
+    "@type": [
+      "http://example.org/systems_engineering#NonFunctionalRequirement"
+    ],
+    "http://example.org/systems_engineering#hasDescription": [
+      {
+        "@value": "System response time shall not exceed 2 seconds"
+      }
+    ],
+    "http://example.org/systems_engineering#hasIdentifier": [
+      {
+        "@value": "496361aa-c99f-4d42-a33d-e90805e58440"
+      }
+    ],
+    "http://example.org/systems_engineering#hasPriority": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 2
+      }
+    ],
+    "http://example.org/systems_engineering#hasStatus": [
+      {
+        "@value": "draft"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/systems_engineering#component_fb59471e-ac4c-4efd-8e2d-d90c340e6636",
+    "@type": [
+      "http://example.org/systems_engineering#Component"
+    ],
+    "http://example.org/systems_engineering#hasDescription": [
+      {
+        "@value": "Database access and management component"
+      }
+    ],
+    "http://example.org/systems_engineering#hasIdentifier": [
+      {
+        "@value": "fb59471e-ac4c-4efd-8e2d-d90c340e6636"
+      }
+    ],
+    "http://example.org/systems_engineering#implements": [
+      {
+        "@id": "http://example.org/systems_engineering#requirement_e5cdd7a9-e55f-43a9-8397-7df00b4cd315"
+      }
+    ]
+  },
+  {
+    "@id": "http://example.org/systems_engineering#component_380677b9-1606-43fb-bde0-e7947638bfea",
+    "@type": [
+      "http://example.org/systems_engineering#Component"
+    ],
+    "http://example.org/systems_engineering#hasDescription": [
+      {
+        "@value": "Service handling user authentication"
+      }
+    ],
+    "http://example.org/systems_engineering#hasIdentifier": [
+      {
+        "@value": "380677b9-1606-43fb-bde0-e7947638bfea"
+      }
+    ],
+    "http://example.org/systems_engineering#implements": [
+      {
+        "@id": "http://example.org/systems_engineering#requirement_cac54294-5266-4816-b41f-6b383ee7f72b"
+      }
+    ]
+  }
+]
